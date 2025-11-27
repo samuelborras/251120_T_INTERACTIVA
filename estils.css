@@ -1,0 +1,59 @@
+body {
+margin: 0;
+background: #0d1b2a;
+font-family: 'Rajdhani', sans-serif;
+color: #e0e6ed;
+overflow: hidden;
+}
+.capcelera {
+padding: 20px 0;
+text-align: center;
+background: #1b263b;
+border-bottom: 2px solid #415a77;
+}
+.titol {
+font-size: 32px;
+font-weight: 700;
+color: #e0e6ed;
+margin: 0;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+.subtitol {
+margin-top: 6px;
+font-size: 16px;
+font-weight: 300;
+color: #a9b7c9;
+}
+.contenidor {
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-top: 18px;
+}
+.panell-info {
+background: #1b263b;
+width: 80%;
+max-width: 900px;
+padding: 10px;
+text-align: center;
+border: 1px solid #415a77;
+border-radius: 6px;
+margin-bottom: 15px;
+}
+.peu {
+font-size: 14px;
+font-family: "Roboto Mono", monospace;
+color: #bfc9d6;
+}
+.zona-canvas {
+width: 100%;
+display: flex;
+justify-content: center;
+}
+canvas {
+border: 2px solid #778da9;
+border-radius: 4px;
+box-shadow: 0 0 12px rgba(150, 180, 210, 0.25);
+background: #0d1b2a;
+}
